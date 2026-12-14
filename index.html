@@ -2,8 +2,44 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funkycfunkydo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      min-height: 100%;
+      margin: 0;
+      background: #000;
+    }
+
+    main {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      place-items: center;
+      padding: 2rem;
+      background-color: #000;
+      background-image: url("./funkycfunkydo-bg.png");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    img {
+      display: block;
+      width: min(80vw, 70vh, 600px);
+      height: auto;
+    }
+  </style>
 </head>
 <body>
+  <main>
+    <img src="./funkycfunkydo.png" alt="Funkycfunkydo">
+  </main>
 </body>
 </html>
